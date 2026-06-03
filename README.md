@@ -5,6 +5,8 @@
 I build the infrastructure that powers real businesses — from trading platforms to restaurant management systems. I care about clean architecture, reliable automation, and software that actually ships.
 
 ---
+<img width="1366" height="608" alt="image" src="https://github.com/user-attachments/assets/78f61a81-d917-48f9-ac01-8ea06f94d690" />
+
 
 ## 🚀 Live Projects
 
