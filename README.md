@@ -1,54 +1,61 @@
-# Hey, I'm Azeem Amjad 👋
+# Azeem Amjad
 
-**Backend Developer · Automation Specialist · Systems Builder**
+### Python & Full-Stack Developer | Business Automation, APIs & SaaS
 
-I build the infrastructure that powers real businesses — from trading platforms to restaurant management systems. I care about clean architecture, reliable automation, and software that actually ships.
+I build practical backend systems and business applications with Python, Django, FastAPI, PostgreSQL and React. My work focuses on automating repetitive workflows, integrating APIs and shipping software that solves real operational problems.
 
----
+- Based in Lahore, Pakistan — open to remote contract and full-time work
+- Portfolio: https://dev-link.cloud/azeem-amjad
+- LinkedIn: https://www.linkedin.com/in/azeem-amjad-40b295233/
+- Email: azeemamjad225@gmail.com
 
-## 🚀 Live Projects
+## What I can help with
 
-### [Orewire.com](https://orewire.com)
-> Platform for traders and mining experts
+- Django, Django REST Framework and FastAPI backends
+- REST API design and third-party API integrations
+- PostgreSQL database design
+- Python automation, web scraping, browser automation and data pipelines
+- React frontends connected to backend APIs
+- Debugging and improving existing Python and full-stack applications
 
-A specialized platform serving the trading and mining industry. Built for performance, reliability, and the specific workflows of professionals in these fields.
+## Selected work
 
-### [Rafikis.ae](https://rafikis.ae)
-> Restaurant management & web presence
+### [OreWire](https://orewire.com/) — Mining filings intelligence platform
 
-Designed and developed the full web solution for Rafikis, a UAE-based restaurant, covering everything from the customer-facing site to backend systems.
+A live platform that brings Canadian mining company disclosures, regulatory filings, news releases and company watchlists into one web application. Built with Node.js/Express, React/TypeScript and PostgreSQL, with browser-based data ingestion and AI-assisted structured extraction.
 
----
+[Source code](https://github.com/azeemamjad/Orewire)
 
-## 🛠️ Skills
+### [PropertyClosets](https://propertyclosets.com/) — Property inspection workflow
 
-**Languages**
+A property-inspection application for documenting unit condition with room photos, notes, condition ratings and locked PDF reports. Includes tenant acknowledgment through an emailed signature code and a complete report workflow.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+[Sample report](https://propertyclosets.com/sample-report)
 
-**Expertise**
+### [RAFIKIS](https://rafikis.ae/) — Restaurant website
 
-| Area | Focus |
-|------|-------|
-| Backend APIs | REST API design, server-side architecture, scalable systems |
-| Automation | Workflow automation, scripting, process optimization |
-| DevOps / Deployment | CI/CD, containerization, cloud infrastructure |
-| Database Design | Schema design, query optimization, data pipelines |
+A live public website for an East African grill restaurant in Al Quoz, Dubai, presenting the restaurant's story, menu, location and contact details. Built with React, TypeScript, TanStack Start, Tailwind CSS and Vite.
 
-**Experience:** 3-5 years
+[Source code](https://github.com/azeemamjad/RAFIKIS)
 
----
+### [Weather-Aware Routing](https://spotter-weather.dev-link.cloud/) — Route comparison app
 
-## 💬 Let's Connect
+A React and Django application that compares road routes using forecast weather at the estimated arrival time and load-dependent risk. Includes a forecast heatmap and demonstration mode.
 
-- 🌐 Working on: [Orewire.com](https://orewire.com)
-- 📍 Based in Pakistan
+[Source code](https://github.com/azeemamjad/spotter-weather-routing)
 
----
+### [Slot Booking App](https://github.com/azeemamjad/slot_booking_app) — Gaming zone bookings
 
-*Open to collaborations, freelance projects, and interesting problems worth solving.*
+A slot-booking application built with FastAPI and React for managing gaming-zone reservations.
+
+## Experience & education
+
+- **Full Stack Developer (Contract)**, Code Graphers · Jun 2026 – Sep 2026
+- **Backend Python Intern**, Code Graphers · Jul 2025 – Sep 2025
+- **Automation and Scripting Specialist**, Devlink Technologies · Apr 2024 – Sep 2026
+- **.NET Developer**, Devlink Technologies · Mar 2022 – Jun 2024
+- **BS Software Engineering**, COMSATS University Islamabad · Feb 2022 – Feb 2026
+
+## Tech
+
+`Python` `Django` `Django REST Framework` `FastAPI` `Flask` `PostgreSQL` `React` `TypeScript` `JavaScript` `Node.js` `Express` `Playwright` `Selenium` `Beautiful Soup` `Git`
